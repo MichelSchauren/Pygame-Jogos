@@ -1,0 +1,18 @@
+[
+  {
+    "nome": "Treino 01",
+    "cor": [
+      255,
+      255,
+      255
+    ],
+    "check": "mole.pkl",
+    "campeao": "C_mole.pkl",
+    "config": "mole.txt",
+    "ativo": true,
+    "populacao": 80,
+    "geracao": 1,
+    "max_geracoes": 30,
+    "intervalo_salvamento": 1
+  }
+]

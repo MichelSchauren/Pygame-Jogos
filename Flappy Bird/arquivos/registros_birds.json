@@ -1,0 +1,22 @@
+[
+  {
+    "nome": "Eu",
+    "cor": "yellow",
+    "teclas": [
+      1073741906,
+      1073741905
+    ],
+    "campeao": "",
+    "bot": false
+  },
+  {
+    "nome": "Marlo",
+    "cor": "blue",
+    "teclas": [
+      8,
+      8
+    ],
+    "campeao": "C_meu_checkpoint.pkl",
+    "bot": true
+  }
+]
